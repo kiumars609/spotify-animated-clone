@@ -1,0 +1,44 @@
+
+@import './variables';
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#081217,#020409);color:#e6eef2}
+.app-shell{display:grid;grid-template-columns:220px 1fr;grid-template-rows:1fr 80px;grid-template-areas:'sidebar main' 'player player';height:100vh}
+.sidebar{grid-area:sidebar;padding:1.2rem;background:linear-gradient(180deg,#071722,#041018);border-right:1px solid rgba(255,255,255,0.02)}
+.sidebar .brand{font-weight:800;color:#1db954;font-size:1.2rem;margin-bottom:1rem}
+.nav a{display:block;padding:0.5rem 0;color:#bcd3ca;cursor:pointer}
+.playlists{margin-top:1.2rem;color:#9fb0bb}
+.main-area{grid-area:main;overflow:auto;padding:1.4rem}
+.container{max-width:1200px;margin:0 auto}
+.hero{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.2rem}
+.hero-left h1{font-size:2rem;margin:0}
+.hero-left h1 span{color:#1db954}
+.hero-cards img{width:90px;height:90px;object-fit:cover;border-radius:8px;margin-left:8px;box-shadow:0 8px 20px rgba(2,6,10,0.5)}
+.tracks-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.track-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:0.8rem;border-radius:10px;display:flex;gap:0.8rem;align-items:center;cursor:pointer;transition:transform .18s}
+.track-card.active{outline:2px solid rgba(29,185,84,0.12)}
+.track-card .cover{width:72px;height:72px;background-size:cover;background-position:center;border-radius:8px;flex-shrink:0}
+.track-card .meta h3{margin:0;font-size:1rem}
+.track-card .sub{color:#9fb0bb;font-size:0.85rem;margin-top:0.25rem}
+.track-card .actions{margin-left:auto}
+.btn{padding:0.45rem 0.7rem;border-radius:8px;border:0;background:rgba(255,255,255,0.03);color:inherit;cursor:pointer}
+.btn.small{padding:0.35rem 0.5rem;font-size:0.85rem}
+.btn.primary{background:linear-gradient(90deg,#1db954,#14a24b);color:#00150a}
+
+/* player bar */
+.playerbar{grid-area:player;display:flex;align-items:center;justify-content:space-between;padding:0.8rem 1.4rem;border-top:1px solid rgba(255,255,255,0.02);background:linear-gradient(180deg,#021217,#03181a)}
+.player-left{display:flex;align-items:center;gap:0.8rem}
+.now-cover{width:56px;height:56px;border-radius:8px;object-fit:cover}
+.now-meta strong{display:block}
+.player-center{flex:1;display:flex;flex-direction:column;align-items:center;gap:0.6rem}
+.controls{display:flex;gap:0.5rem;align-items:center}
+.progress{width:60%;height:8px;background:rgba(255,255,255,0.03);border-radius:999px;overflow:hidden;cursor:pointer}
+.progress .bar{height:100%;background:linear-gradient(90deg,#1db954,#14a24b);transform-origin:left;transform:scaleX(0)}
+
+/* responsive */
+@media (max-width:900px){
+  .app-shell{grid-template-columns:1fr;grid-template-rows:1fr 80px;grid-template-areas:'main' 'player';}
+  .sidebar{display:none}
+  .tracks-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+  .playerbar .progress{width:100%}
+}

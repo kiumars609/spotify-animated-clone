@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Demo Beat",
+    "artist": "Artist A",
+    "album": "Demo Album",
+    "duration": "2:14",
+    "src": "https://filesamples.com/samples/audio/mp3/sample1.mp3",
+    "cover": "https://picsum.photos/seed/1/300/300"
+  },
+  {
+    "id": 2,
+    "title": "Lofi Nights",
+    "artist": "Artist B",
+    "album": "Chill",
+    "duration": "3:05",
+    "src": "https://filesamples.com/samples/audio/mp3/sample2.mp3",
+    "cover": "https://picsum.photos/seed/2/300/300"
+  },
+  {
+    "id": 3,
+    "title": "Electric Pulse",
+    "artist": "Artist C",
+    "album": "Electro",
+    "duration": "2:48",
+    "src": "https://filesamples.com/samples/audio/mp3/sample3.mp3",
+    "cover": "https://picsum.photos/seed/3/300/300"
+  }
+]

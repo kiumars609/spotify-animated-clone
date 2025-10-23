@@ -1,0 +1,23 @@
+{
+  "name": "spotify-animated-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spotify UI Clone \u2014 Animated Music App (React + Sass + Framer Motion + GSAP)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.1",
+    "framer-motion": "^10.12.16",
+    "gsap": "^3.12.2",
+    "sass": "^1.73.0"
+  },
+  "devDependencies": {
+    "vite": "^5.1.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
